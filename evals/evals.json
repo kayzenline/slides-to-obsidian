@@ -1,0 +1,26 @@
+{
+  "skill_name": "slides-to-obsidian",
+  "evals": [
+    {
+      "id": 0,
+      "name": "bg-creation",
+      "prompt": "帮我把这个 lecture slide 整理成 obsidian 笔记，放到 cs/COMP2521 这个文件夹里。slide 在 ~/Downloads/8.1 - Hash Tables.pdf。",
+      "expected_output": "Creates _Course Background.md for COMP2521 (no cache existed), then a 'Week 08 - Hash Tables.md' note in cs/COMP2521. Note is bilingual (Chinese prose + English terms), has YAML frontmatter, sectioned layout, LaTeX for any complexity/math, a quick-review list, and links back to the background.",
+      "files": ["~/Downloads/8.1 - Hash Tables.pdf"]
+    },
+    {
+      "id": 1,
+      "name": "math-heavy",
+      "prompt": "把这份 MATH1081 的 slide 做成 obsidian 笔记，存到 cs/MATH1081。文件是 ~/Downloads/MATH1081-Topic-1.pdf，帮我把重点和数学符号都整理清楚。",
+      "expected_output": "Creates a COURSE background for MATH1081 then a 'Week 01 - ...' note in cs/MATH1081. Math/set/logic notation rendered in proper LaTeX ($...$ / $$...$$), adaptive depth on the 2-3 hardest concepts, bilingual, well-sectioned.",
+      "files": ["~/Downloads/MATH1081-Topic-1.pdf"]
+    },
+    {
+      "id": 2,
+      "name": "existing-bg",
+      "prompt": "再帮我加一篇笔记：~/Downloads/9.2 - Tries.pdf，还是放 cs/COMP2521 文件夹下。",
+      "expected_output": "A '_Course Background.md' already exists in cs/COMP2521 — the skill should READ it (not recreate/overwrite it) and use it for framing, then create 'Week 09 - Tries.md'. Bilingual, sectioned, LaTeX where relevant, links to the background.",
+      "files": ["~/Downloads/9.2 - Tries.pdf"]
+    }
+  ]
+}
